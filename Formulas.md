@@ -6,7 +6,7 @@ If you find an error here, don’t hesitate and [open an issue](https://github.c
 
 ![formula](https://latex.codecogs.com/gif.latex?L%3D%5Csqrt%5B5%5D%7B100%7D%5E%7BM_%7BSun%7D-M%7D)
 
-M = Absolute magnitude, L = luminosity (Suns)
+M = Absolute magnitude, L = Luminosity (Suns)
 
 **Absolute magnitude from luminosity**
 
