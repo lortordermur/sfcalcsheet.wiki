@@ -1,3 +1,5 @@
+If you find an error here, don’t hesitate and [open an issue](https://github.com/lortordermur/sfcalcsheet/issues).
+
 ### Star formulas ###
 
 **Luminosity from absolute magnitude**
