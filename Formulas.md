@@ -1,0 +1,172 @@
+### Star formulas ###
+
+**Luminosity from absolute magnitude**
+
+![formula](https://latex.codecogs.com/gif.latex?L%3D%5Csqrt%5B5%5D%7B100%7D%5E%7BM_%7BSun%7D-M%7D)
+
+M = Absolute magnitude, L = luminosity (Suns)
+
+**Absolute magnitude from luminosity**
+
+![formula](https://latex.codecogs.com/gif.latex?M%3DM_%7BSun%7D-2.5%5Ccdot%20%5Clog_%7B10%7D%28L%29)
+
+M = Absolute magnitude, L = Luminosity (Suns)
+
+**Visible magnitude from absolute magnitude and distance**
+
+![formula](https://latex.codecogs.com/gif.latex?m%3DM-5&plus;5%5Ccdot%20%5Clog_%7B10%7D%28d%29)
+
+m = Visible magnitude, M = Absolute magnitude, d = Distance (pc)
+
+**Luminosity difference from absolute magnitudes**
+
+![formula](https://latex.codecogs.com/gif.latex?%5CDelta%20L%3D%5Csqrt%5B5%5D%7B100%7D%5E%7B%28M_%7Bbig%7D-M_%7Bsmall%7D%29%7D)
+
+L = Luminosity, M = Absolute magnitude
+
+**Luminosity from mass**
+
+![formula](https://latex.codecogs.com/gif.latex?L%3Dm%5E%7B3.5%7D)
+
+L = Luminosity (Suns), m = Mass (Suns)
+
+**Radius from mass (stars less massive than the Sun)**
+
+![formula](https://latex.codecogs.com/gif.latex?r%3Dm%5E%7B0.8%7D)
+
+r = Radius (Suns), m = Mass (Suns)
+
+**Radius from mass (stars as massive or more massive than the Sun)**
+
+![formula](https://latex.codecogs.com/gif.latex?r%3Dm%5E%7B0.57%7D)
+
+r = Radius (Suns), m = Mass (Suns)
+
+**Inner rim of habitable zone**
+
+![formula](https://latex.codecogs.com/gif.latex?r_%7Bh%20_%7Binner%7D%7D%3D%5Csqrt%7B%5Cfrac%7BL%7D%7B1.1%7D%7D)
+
+r(h(inner)) = Inner rim (AU), L = Luminosity (Suns)
+
+**Outer rim of habitable zone**
+
+![formula](https://latex.codecogs.com/gif.latex?r%20_%7Bh%20_%7Bouter%7D%7D%3D%5Csqrt%7B%5Cfrac%7BL%7D%7B0.53%7D%7D)
+
+r(h(outer)) = Outer rim (AU), L = Luminosity (Suns)
+
+**Main sequence life span from mass**
+
+![formula](https://latex.codecogs.com/gif.latex?l%3D10%5E%7B10%7D%5Ccdot%20%28%5Cfrac%7B1%7D%7Bm%7D%29%5E%7B2.5%7D)
+
+l = Life span (years), m = Mass (Suns)
+
+
+### Planet formulas ###
+
+**Radius from mass and density**
+
+![formula](https://latex.codecogs.com/gif.latex?r%3D%5Csqrt%5B3%5D%7B%5Cfrac%7B3m%7D%7B4%5Cpi%20%5Ccdot%20%5Crho%7D%7D)
+
+r = Radius (m), m = Mass (kg), ρ = Density (kg/m³)
+
+**Gravitational acceleration from mass and radius**
+
+![formula](https://latex.codecogs.com/gif.latex?g%3D%5Cfrac%7BG%5Ccdot%20m%7D%7Br%5E2%7D)
+
+g = Gravitational acceleration (m/s²), G = Gravitational constant, m = Body mass (kg), r = Body radius (m)
+
+**Escape velocity from mass and radius**
+
+![formula](https://latex.codecogs.com/gif.latex?v_%7Be%7D%3D%5Csqrt%7B%5Cfrac%7B2m%5Ccdot%20G%7D%7Br%7D%7D)
+
+v(e) = Escape velocity (m/s), G = Gravitational constant, m = Mass (kg), r = Radius (m)
+
+**Roche limit (rigid bodies) from densities**
+
+![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%20%5Csqrt%5B3%5D%7B1.26%5Ccdot%20%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
+
+d = Roche limit (m), r(p) = Planet radius (m), ρ(p) = Density of planet (kg/m³), ρ(s) = Density of satellite (kg/m³)
+
+**Roche limit (fluid/loose bodies) from densities**
+
+![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%20%5Csqrt%5B3%5D%7B2.44%5Ccdot%20%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
+
+d = Roche limit (m), r(p) = Planet radius (m), ρ(p) = Density of planet (kg/m³), ρ(s) = Density of satellite (kg/m³)
+
+**Orbital period from distance and mass**
+
+![formula](https://latex.codecogs.com/gif.latex?T%3D%5Csqrt%7B%5Cfrac%7B4%5Cpi%20%5E2%5Ccdot%20d%5E3%7D%7BG%5Ccdot%20m%7D%7D)
+
+T = Orbital period (s), d = Semi-major axis (m), G = Gravitational constant, m = Mass of orbited body (kg)
+
+**Tidal force**
+
+![formula](https://latex.codecogs.com/gif.latex?F%20_%7Bt%7D%3DG%5Ccdot%20m%5Ccdot%20%5Cfrac%7B2r%7D%7Bd%5E3%7D)
+
+F(t) = Tidal force (per unit mass), G = Gravitational constant, m = Mass of causing body (kg), r = Radius of affected body (m), d = Distance between bodies (m)
+
+**Effective temperature**
+
+![formula](https://latex.codecogs.com/gif.latex?T%20_%7Be%7D%3D%5Csqrt%5B4%5D%7B%5Cfrac%7B%281-A%29%5Ccdot%20L%7D%7B16%5Cpi%20%5Ccdot%20d%5E2%5Ccdot%20%5Csigma%20%7D%7D)
+
+T(e) = Effective temperature (K), A = Bond albedo of planet, L = Luminosity of star (W), d = Distance to star (m), σ = Stefan-Boltzmann constant
+
+**Surface temperature**
+
+![formula](https://latex.codecogs.com/gif.latex?T%20_%7Bs%7D%3DT%20_%7Be%7D%5Ccdot%20%5Csqrt%5B4%5D%7B%5Cfrac%7B1%7D%7B1-%5Cfrac%7B%5Cepsilon%20%7D%7B2%7D%7D%7D)
+
+T(s) = Surface temperature (K), T(e) = Effective temperature (K), ε = Atmospheric absorption (0-1)
+
+**Land area**
+
+![formula](https://latex.codecogs.com/gif.latex?A%20_%7Bl%7D%3D4%5Cpi%20%5Ccdot%20r%5E2%5Ccdot%20A%20_%7Blp%7D)
+
+A(l) = Land area (km²), r = Planet radius (km), A(l(p)) = Land percentage (0-1)
+
+
+### Satellite formulas ###
+
+**Visual diameter**
+
+![formula](https://latex.codecogs.com/gif.latex?w%3D2%5Ccdot%20%5Carcsin%28%5Cfrac%7Br%7D%7Bd%7D%29)
+
+w = Visual diameter (rad), r = Radius of satellite (km), d = Diameter of satellite (km)
+
+**Visual area from visual diameter**
+
+![formula](https://latex.codecogs.com/gif.latex?A%3D%5Cpi%20%5Ccdot%20%28%5Cfrac%7Bw%7D%7B2%7D%29%5E2)
+
+A = Visual area (rad²), w = Visual diameter (rad)
+
+
+### Compact object formulas ###
+
+**Schwarzschild radius**
+
+![formula](https://latex.codecogs.com/gif.latex?r%20_%7Bs%7D%3D%5Cfrac%7B2G%5Ccdot%20m%7D%7Bc%5E2%7D)
+
+r(s) = Schwarzschild radius (m), G = Gravitational constant, m = Mass (kg), c = Speed of light (m/s)
+
+
+### Impact formulas
+
+**Impactor mass**
+
+![formula](https://latex.codecogs.com/gif.latex?m%3D%5Cfrac%7B4%7D%7B3%7D%5Ccdot%20%5Cpi%20%5Ccdot%20%5Crho%20%5Ccdot%20r%5E3)
+
+m = Impactor mass (kg), ρ = Impactor density (kg/m³), r = Impactor radius (m)
+
+**Impactor kinetic energy**
+
+![formula](https://latex.codecogs.com/gif.latex?K%3D%5Cfrac%7B1%7D%7B2%7D%5Ccdot%20m%5Ccdot%20v%5E2)
+
+K = Kinetic energy (J), m = Impactor mass (kg), v = Impactor velocity (m/s)
+
+
+### Travel formulas ###
+
+**Time dilation (observer time)**
+
+![formula](https://latex.codecogs.com/gif.latex?%5CDelta%20_%7Bt%7D%3D%5Cfrac%7B1%7D%7B%5Csqrt%7B1-%5Cfrac%7Bv%5E2%7D%7Bc%5E2%7D%7D%7D)
+
+t = Time, v = Velocity (m/s), c = Speed of light (m/s)
