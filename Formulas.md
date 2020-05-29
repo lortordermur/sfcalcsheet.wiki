@@ -130,15 +130,15 @@ A(l) = Land area (km²), r = Planet radius (km), A(l(p)) = Land percentage (0-1)
 
 **Visual diameter**
 
-![formula](https://latex.codecogs.com/gif.latex?w%3D2%5Ccdot%20%5Carcsin%28%5Cfrac%7Br%7D%7Bd%7D%29)
+![formula](https://latex.codecogs.com/gif.latex?d%20_%7Bv%7D%3D2%5Ccdot%20%5Carcsin%28%5Cfrac%7Br%7D%7Bd%7D%29)
 
-w = Visual diameter (rad), r = Radius of satellite (km), d = Diameter of satellite (km)
+d(v) = Visual diameter (rad), r = Radius of satellite (km), d = Distance to satellite (km)
 
 **Visual area from visual diameter**
 
-![formula](https://latex.codecogs.com/gif.latex?A%3D%5Cpi%20%5Ccdot%20%28%5Cfrac%7Bw%7D%7B2%7D%29%5E2)
+![formula](https://latex.codecogs.com/gif.latex?A%3D%5Cpi%20%5Ccdot%20%28%5Cfrac%7Bd%20_%7Bv%7D%7D%7B2%7D%29%5E2)
 
-A = Visual area (rad²), w = Visual diameter (rad)
+A = Visual area (rad²), d(v) = Visual diameter (rad)
 
 
 ### Compact object formulas ###
