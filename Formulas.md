@@ -178,3 +178,15 @@ K = Kinetic energy (J), m = Impactor mass (kg), v = Impactor velocity (m/s)
 ![formula](https://latex.codecogs.com/gif.latex?%5CDelta%20_%7Bt%7D%3D%5Cfrac%7B1%7D%7B%5Csqrt%7B1-%5Cfrac%7Bv%5E2%7D%7Bc%5E2%7D%7D%7D)
 
 t = Time, v = Velocity (m/s), c = Speed of light (m/s)
+
+**Uniform acceleration time**
+
+![formula](https://latex.codecogs.com/gif.latex?t%20_%7Ba%7D%3D%5Cfrac%7Bv%20_%7Bf%7D-v%20_%7Bi%7D%7D%7Ba%7D)
+
+t(a) = Acceleration time (s), v(f) = Final velocity (m/s), v(i) = Initial velocity (m/s), a = Acceleration (m/s²)
+
+**Uniform acceleration distance**
+
+![formula](https://latex.codecogs.com/gif.latex?d%3D%5Cfrac%7B%28v%20_%7Bi%7D&plus;v%20_%7Bf%7D%29%5Ccdot%20t%20_%7Ba%7D%7D%7B2%7D)
+
+d = Distance (m), v(i) = Initial velocity (m/s), v(f) = Final velocity (m/s), t(a) = Acceleration time (s)
