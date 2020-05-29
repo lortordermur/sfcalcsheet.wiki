@@ -85,13 +85,13 @@ v(e) = Escape velocity (m/s), G = Gravitational constant, m = Mass (kg), r = Rad
 
 **Roche limit (rigid bodies) from densities**
 
-![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%20%5Csqrt%5B3%5D%7B1.26%5Ccdot%20%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
+![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%201.26%5Ccdot%20%5Csqrt%5B3%5D%7B%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
 
 d = Roche limit (m), r(p) = Planet radius (m), ρ(p) = Density of planet (kg/m³), ρ(s) = Density of satellite (kg/m³)
 
 **Roche limit (fluid/loose bodies) from densities**
 
-![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%20%5Csqrt%5B3%5D%7B2.44%5Ccdot%20%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
+![formula](https://latex.codecogs.com/gif.latex?d%3Dr_%7Bp%7D%5Ccdot%202.44%5Ccdot%20%5Csqrt%5B3%5D%7B%5Cfrac%7B%5Crho%20_%7Bp%7D%7D%7B%5Crho%20_%7Bs%7D%7D%7D)
 
 d = Roche limit (m), r(p) = Planet radius (m), ρ(p) = Density of planet (kg/m³), ρ(s) = Density of satellite (kg/m³)
 
