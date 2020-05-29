@@ -149,6 +149,12 @@ A = Visual area (rad²), d(v) = Visual diameter (rad)
 
 r(s) = Schwarzschild radius (m), G = Gravitational constant, m = Mass (kg), c = Speed of light (m/s)
 
+**Black hole lifetime**
+
+![formula](https://latex.codecogs.com/gif.latex?t%20_%7Bl%7D%3Dm%5E3%5Ccdot%20%5Cfrac%7B5120%5Ccdot%20%5Cpi%20%5Ccdot%20G%5E2%7D%7B%5Chbar%5Ccdot%20c%5E4%7D)
+
+t(l) = Lifetime (s), m = Mass (kg), G = Gravitational constant, ℏ = Dirac constant, c = Speed of light (m/s)
+
 
 ### Impact formulas
 
