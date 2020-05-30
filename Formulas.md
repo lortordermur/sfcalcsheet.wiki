@@ -146,6 +146,8 @@ A(v) = Visual area (rad²), d(v) = Visual diameter (rad)
 
 E(v) = Illuminance (full moons; ≈ 0.25 lux), A(v) = Visual area (rad²), A(b) = Bond albedo (0-1)
 
+48900 is a shorthand for 1 divided by half the Moon’s angular diameter (in radians) squared. 0.12 is the Moon’s bond albedo.
+
 
 ### Compact object formulas ###
 
