@@ -144,7 +144,7 @@ A(v) = Visual area (rad²), d(v) = Visual diameter (rad)
 
 ![formula](https://latex.codecogs.com/gif.latex?E%20_%7Bv%7D%3D%5Cfrac%7BA%20_%7Bv%7D%5Ccdot%20%28%5Cfrac%7BA%20_%7Bb%7D%7D%7B0.12%7D%29%7D%7B%28%5Cfrac%7B%5Cpi%20%7D%7B48900%7D%29%7D)
 
-E(v) = Illuminance (full moons = 0.25 lux), A(v) = Visual area (rad²), A(b) = Bond albedo (0-1)
+E(v) = Illuminance (full moons; ≈ 0.25 lux), A(v) = Visual area (rad²), A(b) = Bond albedo (0-1)
 
 
 ### Compact object formulas ###
