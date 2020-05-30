@@ -1,4 +1,4 @@
-If you find an error here, don’t hesitate and [open an issue](https://github.com/lortordermur/sfcalcsheet/issues).
+If you find an error here, don’t hesitate and [file an issue](https://github.com/lortordermur/sfcalcsheet/issues).
 
 ### Star formulas ###
 
