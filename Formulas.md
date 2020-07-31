@@ -62,6 +62,18 @@ r(h(outer)) = Outer rim (AU), L = Luminosity (Suns)
 
 l = Life span (years), m = Mass (Suns)
 
+**Orbital period of binary orbit from distance and mass**
+
+![formula](https://latex.codecogs.com/gif.latex?T%3D2%5Cpi%20%5Ccdot%20%5Csqrt%7B%5Cfrac%7Bd%5E%7B3%7D%7D%7BG%5Ccdot%20%28m_%7B1%7D%20&plus;%20m_%7B2%7D%29%7D%7D)
+
+T = Orbital period (s), d = Separation of bodies’ centers/sum of semi-major axes (m), G = Gravitational constant, m(1) and m(2) = Masses of orbiting bodies (kg)
+
+**Barycenter of binary orbit**
+
+![formula](https://latex.codecogs.com/gif.latex?d_%7Bb%7D%3D%5Cfrac%7Bd%7D%7B1&plus;%5Cfrac%7Bm_%7B1%7D%7D%7Bm_%7B2%7D%7D%7D)
+
+d(b) = Distance of barycenter to center of first body (m), d = Distance between bodies’ centers (m), m(1) and m(2) = Masses of orbiting bodies (kg)
+
 
 ### Planet formulas ###
 
