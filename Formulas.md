@@ -195,7 +195,25 @@ m = Impactor mass (kg), ρ = Impactor density (kg/m³), r = Impactor radius (m)
 
 ![formula](https://latex.codecogs.com/gif.latex?K%3D%5Cfrac%7B1%7D%7B2%7D%5Ccdot%20m%5Ccdot%20v%5E2)
 
-K = Kinetic energy (J), m = Impactor mass (kg), v = Impactor velocity (m/s)
+K = Impactor kinetic energy (J), m = Impactor mass (kg), v = Impactor velocity (m/s)
+
+**Impact crater approximate size**
+
+![formula](https://latex.codecogs.com/gif.latex?d_%7Bc%7D%3D%28%5Cfrac%7BK%7D%7BE_%7Bkt%7D%7D%29%5E%7B0.3%7D%5Ccdot%20d_%7Bkt%7D)
+
+d(c) = Approximate crater diameter (m), K = Impactor kinetic energy (J), E(kt) = Energy of 1 kt TNT (4.184 × 10^12 J), d(kt) = Crater diameter of 1 kt TNT (46 m)
+
+**Impact crater size lower bound**
+
+![formula](https://latex.codecogs.com/gif.latex?d_%7Bcrlower%7D%3D%5Cfrac%7Bd_%7Bc%7D%7D%7B3.48%7D)
+
+d(crlower) = Crater diameter lower bound, d(c) = approximate crater diameter
+
+**Impact crater size upper bound**
+
+![formula](https://latex.codecogs.com/gif.latex?d_%7Bcrupper%7D%3Dd_%7Bc%7D%5Ccdot%203.48)
+
+d(crupper) = Crater diameter upper bound, d(c) = approximate crater diameter
 
 
 ### Travel formulas ###
