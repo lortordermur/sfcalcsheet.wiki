@@ -1,5 +1,6 @@
 If you find an error here, don’t hesitate and [file an issue](https://github.com/lortordermur/sfcalcsheet/issues).
 
+
 ### Star formulas ###
 
 **Luminosity from absolute magnitude**
@@ -182,7 +183,7 @@ r(s) = Schwarzschild radius (m), G = Gravitational constant, m = Mass (kg), c = 
 t(l) = Lifetime (s), m = Mass (kg), G = Gravitational constant, ℏ = Dirac constant, c = Speed of light (m/s)
 
 
-### Impact formulas
+### Impact formulas ###
 
 **Impactor mass**
 
