@@ -199,9 +199,11 @@ K = Impactor kinetic energy (J), m = Impactor mass (kg), v = Impactor velocity (
 
 **Impact crater approximate size**
 
-![formula](https://latex.codecogs.com/gif.latex?d_%7Bc%7D%3D%28%5Cfrac%7BK%7D%7BE_%7Bkt%7D%7D%29%5E%7B0.3%7D%5Ccdot%20d_%7Bkt%7D)
+![formula](https://latex.codecogs.com/gif.latex?d_%7Bc%7D%3D%28%5Cfrac%7BK%7D%7B%284.184%5Ccdot%2010%5E%7B12%7D%29%7D%29%5E%7B0.3%7D%5Ccdot%2046)
 
-d(c) = Approximate crater diameter (m), K = Impactor kinetic energy (J), E(kt) = Energy of 1 kt TNT (4.184 × 10^12 J), d(kt) = Crater diameter of 1 kt TNT (46 m)
+d(c) = Approximate crater diameter (m), K = Impactor kinetic energy (J)
+
+4.184 × 10^12 is the explosion energy of 1 kt TNT in joules. 46 is the diameter of the crater left by the explosion of 1 kt TNT (in meters).
 
 **Impact crater size lower bound**
 
