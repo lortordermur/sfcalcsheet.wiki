@@ -217,6 +217,32 @@ d(crlower) = Crater diameter lower bound, d(c) = approximate crater diameter
 
 d(crupper) = Crater diameter upper bound, d(c) = approximate crater diameter
 
+**Bomb blast maximum fireball radius**
+
+![formula](https://latex.codecogs.com/gif.latex?r_%7Bmax%7D%3DE%5E%7B0.4%7D%5Ccdot%2039)
+
+r(max) = Maximum fireball radius (m), E = Bomb yield (kt TNT)
+
+This is an intermediate formula between the approximate fireball sizes of aerial and ground-based detonations.
+
+**Bomb blast fireball duration**
+
+![formula](https://latex.codecogs.com/gif.latex?t%3DE%5E%7B0.45%7D%5Ccdot%200.2)
+
+t = Fireball duration (s), E = Bomb yield (kt TNT)
+
+**Bomb blast crater diameter**
+
+![formula](https://latex.codecogs.com/gif.latex?d%3DE%5E%7B0.3%7D%5Ccdot%2048.8)
+
+d = Crater diameter (m), E = Bomb yield (kt TNT)
+
+**Bomb blast shockwave radius**
+
+![formula](https://latex.codecogs.com/gif.latex?r%3DE%5E%7B%5Cfrac%7B1%7D%7B5%7D%7D%5Ccdot%20%5CDelta%20t%5E%7B%5Cfrac%7B2%7D%7B5%7D%7D%5Ccdot%20%5Crho%20%5E%7B-%5Cfrac%7B1%7D%7B5%7D%7D)
+
+r = Shockwave radius (m), E = Explosion energy (J), Δt = Time since detonation (s), ρ = Mass density of medium (kg/m³)
+
 
 ### Travel formulas ###
 
