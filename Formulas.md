@@ -223,7 +223,7 @@ d(crupper) = Crater diameter upper bound, d(c) = approximate crater diameter
 
 r(max) = Maximum fireball radius (m), E = Bomb yield (kt TNT)
 
-This is an intermediate formula between the approximate fireball sizes of aerial and ground-based detonations.
+This is an intermediate formula between the approximate fireball radii of aerial and ground-based detonations. Use a multiplicator of 33.5 for aerial and 44 for ground-based detonations.
 
 **Bomb blast fireball duration**
 
