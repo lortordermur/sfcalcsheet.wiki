@@ -233,7 +233,7 @@ t = Fireball duration (s), E = Bomb yield (kt TNT)
 
 **Bomb blast crater diameter**
 
-![formula](https://latex.codecogs.com/gif.latex?d%3DE%5E%7B0.3%7D%5Ccdot%2048.8)
+![formula](https://latex.codecogs.com/gif.latex?d%3DE%5E%7B0.3%7D%5Ccdot%2046)
 
 d = Crater diameter (m), E = Bomb yield (kt TNT)
 
