@@ -4,8 +4,9 @@
   \__ \/ /_  / /   / __ `/ / ___/\__ \/ __ \/ _ \/ _ \/ __/‧    ‧     ⁕  ⁑  ‧
  ___/ / __/ / /___/ /_/ / / /__ ___/ / / / /  __/  __/ /_     ⁕ ‧   *    ‧    ‧
 /____/_/    \____/\__,_/_/\___//____/_/ /_/\___/\___/\__/  ⁎    *    ‧    ⁕
+S c i e n c e   F i c t i o n   C a l c u l a t i o n   S p r e a d s h e e t
 
 ```
-The science fiction calculation spreadsheet.
+Welcome to the project wiki.
 
-[[Here are most of the formulas|formulas]].
+As a starter, [[here are most of the formulas|formulas]]. Stay tuned for more content to be added gradually.
