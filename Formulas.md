@@ -1,4 +1,6 @@
-If you find a mistake here, don’t hesitate and [file an issue](https://github.com/lortordermur/sfcalcsheet/issues).
+## SFCalcSheet formula collection ##
+
+This is an index of most formulas used internally by [SFCalcSheet](https://github.com/lortordermur/sfcalcsheet). If you find a mistake here, don’t hesitate and [file an issue](https://github.com/lortordermur/sfcalcsheet/issues).
 
 
 ### Star formulas ###
