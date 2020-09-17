@@ -1,4 +1,4 @@
-Turning [SFCalcSheet’s formula collection](https://github.com/lortordermur/sfcalcsheet/wiki/Formulas) into a PDF file is not a complicated task. All you need is a browser extension that lets you select, delete and/or crop elements of a webpage. We are using “Print Edit WE” here.
+Turning [[SFCalcSheet’s formula collection|Formulas]] into a PDF file is not a complicated task. All you need is a browser extension that lets you select, delete and/or crop elements of a webpage. We are using “Print Edit WE” here.
 
 1. Install the Print Edit WE browser extension ([Chrome/Chromium](https://chrome.google.com/webstore/detail/print-edit-we/olnblpmehglpcallpnbgmikjblmkopia), [Firefox](https://addons.mozilla.org/firefox/addon/print-edit-we)).
 2. Click its icon in the browser toolbar. A small toolbar with many buttons will appear on the top of the webpage.
