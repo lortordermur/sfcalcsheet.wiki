@@ -10,7 +10,7 @@ Keyboard shortcuts can speed up working with SFCalcSheet a lot, however they can
 * **`Ctrl`+`PgUp`/`PgDn`**: Switch between sheets
 * **`Shift`+`click`** (on sheet tabs): Select multiple sheets
 
-Take note of the underlined letters in the main menu. The main menus can be opened using **`Alt`**+(underlined letter). Once in the dropdown menu, you can press the underlined letters without Alt. For example, in English LibreOffice the sequence to protect/unprotect the selected sheets ist **`Alt`+`T`**, **`P`**.
+Take note of the underlined letters in the main menu. The main menus can be opened using **`Alt`**+(underlined letter). Once in the dropdown menu, you can press the underlined letters without Alt. For example, in English LibreOffice the sequence to protect/unprotect the selected sheet(s) ist **`Alt`+`T`**, **`P`**.
 
 ### The calculators are versatile ###
 
