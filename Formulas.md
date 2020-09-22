@@ -185,7 +185,7 @@ r(s) = Schwarzschild radius (m), G = Gravitational constant, m = Mass (kg), c = 
 t(l) = Lifetime (s), m = Mass (kg), G = Gravitational constant, ℏ = Dirac constant, c = Speed of light (m/s)
 
 
-### Impact formulas ###
+### Disaster formulas ###
 
 **Impactor mass**
 
