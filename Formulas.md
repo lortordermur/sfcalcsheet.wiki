@@ -128,6 +128,18 @@ r(h) = Radius of Hill sphere, d = Distance to orbited body, m = Mass of body, m(
 
 F(t) = Tidal force (per unit mass), G = Gravitational constant, m = Mass of causing body (kg), r = Radius of affected body (m), d = Distance between bodies (m)
 
+**Habitable zone limits**
+
+![formula](https://latex.codecogs.com/gif.latex?d%3D%5Csqrt%7B%5Cfrac%7BL%5Cdiv%20L_%7BSun%7D%7D%7BS_%7Be%7D%7D%7D)
+
+d = Distance of HZ limit to the star (AU), L = Luminosity (Suns), S(e) = Normalized stellar flux (runaway greenhouse = 1.41; moist greenhouse = 1.107; 1st condensation = 0.53; maximum greenhouse = 0.356)
+
+**Solar irradiance**
+
+![formula](https://latex.codecogs.com/gif.latex?R%3DL%5Ccdot%20G_%7BSC%7D%5Ccdot%20%28%5Cfrac%7B1%7D%7Bd%7D%29%5E%7B2%7D)
+
+R = Irradiance (W/m²), L = Luminosity of star (Suns), G(SC) = Solar constant (1,361 W/m²), d = Distance of planet to star (AU)
+
 **Effective temperature**
 
 ![formula](https://latex.codecogs.com/gif.latex?T%20_%7Be%7D%3D%5Csqrt%5B4%5D%7B%5Cfrac%7B%281-A%29%5Ccdot%20L%7D%7B16%5Cpi%20%5Ccdot%20d%5E2%5Ccdot%20%5Csigma%20%7D%7D)
