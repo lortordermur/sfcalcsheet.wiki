@@ -65,6 +65,12 @@ r(h(outer)) = Outer rim (AU), L = Luminosity (Suns). This is a conservative form
 
 l = Life span (years), m = Mass (Suns)
 
+**Luminosity relative to ZAMS (zero age main sequence)**
+
+![formula](https://latex.codecogs.com/gif.latex?L%3D1&plus;10%5E%7B-10%7D%5Ccdot%20m%5E%7B2.5%7D%5Ccdot%20t)
+
+L = Luminosity (Suns), m = Mass (Suns), t = Age of star (years)
+
 **Orbital period of binary orbit from distance and mass**
 
 ![formula](https://latex.codecogs.com/gif.latex?T%3D2%5Cpi%20%5Ccdot%20%5Csqrt%7B%5Cfrac%7Bd%5E%7B3%7D%7D%7BG%5Ccdot%20%28m_%7B1%7D%20&plus;%20m_%7B2%7D%29%7D%7D)
