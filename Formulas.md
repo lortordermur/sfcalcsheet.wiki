@@ -136,7 +136,7 @@ F(t) = Tidal force (per unit mass), G = Gravitational constant, m = Mass of caus
 
 **Habitable zone limits**
 
-![formula](https://latex.codecogs.com/gif.latex?d%3D%5Csqrt%7B%5Cfrac%7BL%5Cdiv%20L_%7BSun%7D%7D%7BS_%7Be%7D%7D%7D)
+![formula](https://latex.codecogs.com/gif.latex?d%3D%5Csqrt%7B%5Cfrac%7BL%7D%7BS_%7Be%7D%7D%7D)
 
 d = Distance of HZ limit to the star (AU), L = Luminosity (Suns), S(e) = Normalized stellar flux (runaway greenhouse = 1.41; moist greenhouse = 1.107; 1st condensation = 0.53; maximum greenhouse = 0.356)
 
