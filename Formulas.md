@@ -126,7 +126,7 @@ T = Orbital period (s), d = Semi-major axis (m), G = Gravitational constant, m =
 
 ![formula](https://latex.codecogs.com/gif.latex?r_%7Bh%7D%3Dd%5Ccdot%20%5Csqrt%5B3%5D%7B%5Cfrac%7Bm%7D%7B3m_%7Bo%7D%7D%7D)
 
-r(h) = Radius of Hill sphere, d = Distance to orbited body, m = Mass of body, m(o) = Mass of orbited body
+r(h) = Radius of Hill sphere (m), d = Distance to orbited body (m), m = Mass of body (kg), m(o) = Mass of orbited body (kg)
 
 **Tidal force**
 
