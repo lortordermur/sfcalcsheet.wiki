@@ -15,7 +15,7 @@ On the Star sheet, navigate to the “Star properties” calculator. Type in the
 * Mass: 0.8
 * Luminosity: 0.5
 
-If you want to, note down or screenshot the star’s generated basic data. You can use the “Star color” calculator on the same sheet if you need a precise RGB color for an artistic rendering (or similar) of the star.
+If you wish to, note down or screenshot the star’s generated basic data. You can use the “Star color” calculator on the same sheet if you need a precise RGB color for an artistic rendering (or similar) of the star.
 
 ### Step 2: Creating the planets and moons ###
 
