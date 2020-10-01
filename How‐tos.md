@@ -2,3 +2,4 @@ This page will be gradually extended into an exhaustive tutorial resource. How�
 
 * [[How‐to: Make a PDF from the formula collection]]
 * [[How‐to: Get the most out of SFCalcSheet]]
+* [[How‐to: Design a basic solar system]]
