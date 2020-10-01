@@ -59,7 +59,7 @@ Now comes some fun tweaking. Change to the Satellite sheet and scroll to the “
 
 Next, feel free to tinker with the magnetic field and distance to planet in the “satellite properties” paragraph until you have the moon you want. Note down the final results too, of course.
 
-For a bonus, scroll up to the “Satellite appearance” calculator and check out how Planet 3 and its moon look from each other. For the sunlight amount you can use the inverse-square law, in this case 0.85^-2 = 1.3841.
+For a bonus, scroll up to the “Satellite appearance” calculator and check out how Planet 3 and its moon look from each other. For the sunlight amount you can use the inverse-square law, in this case 0.85^-2 * 0.5 = 0,692.
 
 ### Step 3: Whirling everything around ###
 
