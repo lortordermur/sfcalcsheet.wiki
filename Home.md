@@ -9,6 +9,8 @@ S c i e n c e   F i c t i o n   C a l c u l a t i o n   S p r e a d s h e e t
 –––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––––
 
 ```
+## SFCalcSheet wiki ###
+
 Welcome to the project wiki.
 
 For a start here are some [[screenshots|Screenshots]], [[most of the formulas|Formulas]] as well as a growing collection of [[How‐tos]]. Stay tuned for more content to be added gradually.
