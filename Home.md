@@ -14,3 +14,5 @@ S c i e n c e   F i c t i o n   C a l c u l a t i o n   S p r e a d s h e e t
 Welcome to the project wiki.
 
 [[Screenshots]] · [[Formulas]] · [[How‐tos]]
+
+The sections are updated frequently, so check back from time to time.
