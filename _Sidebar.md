@@ -1,5 +1,5 @@
-[[Screenshots]]
+**[[Screenshots]]**
 
-[[Formulas]]
+**[[Formulas]]**
 
-[[How‐tos]]
+**[[How‐tos]]**
