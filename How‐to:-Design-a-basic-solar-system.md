@@ -25,14 +25,14 @@ Next on are the planets; those require two steps each.
 
 Navigate to the “Planetary habitability” calculator on the Planet sheet and provide the following values for the five planets and the habitable moon:
 
-| Body              | Semi-major axis | Bond albedo | Atmospheric absorption |
-| ----------------- | ---------------:| -----------:| ----------------------:|
-| 1st planet        |          0.1 AU |         0.2 |                      0 |
-| 2nd planet        |          0.7 AU |        0.35 |                      1 |
-| 3rd planet        |         0.85 AU |         0.6 |                      0 |
-| 3rd planet’s moon |         0.85 AU |         0.3 |                      1 |
-| 4th planet        |            2 AU |         0.5 |                      0 |
-| 5th planet        |          4.5 AU |        0.75 |                      0 |
+| Body                | Semi-major axis | Bond albedo | Atmospheric absorption |
+| ------------------- | ---------------:| -----------:| ----------------------:|
+| 1st planet          |          0.1 AU |         0.2 |                      0 |
+| 2nd planet          |          0.7 AU |        0.35 |                      1 |
+| 3rd planet          |         0.85 AU |         0.6 |                      0 |
+| * 3rd planet’s moon |         0.85 AU |         0.3 |                      1 |
+| 4th planet          |            2 AU |         0.5 |                      0 |
+| 5th planet          |          4.5 AU |        0.75 |                      0 |
 
 Again, write down the calculated data, especially the thermal properties.
 
@@ -40,16 +40,16 @@ Again, write down the calculated data, especially the thermal properties.
 
 Scroll up to the “Physical properties” calculator. Input the values from the table for the five planets plus the habitable moon and jot down any results you need:
 
-| Body              | Mass        | Density     |
-| ----------------- | -----------:| -----------:|
-| 1st planet        |   0.0553 m⊕ | 5.427 g/cm³ |
-| 2nd planet        |    0.815 m⊕ | 5.243 g/cm³ |
-| 3rd planet        |    317.8 m⊕ | 1.326 g/cm³ |
-| 3rd planet’s moon |    0.107 m⊕ | 3.933 g/cm³ |
-| 4th planet        |     14.5 m⊕ | 1.271 g/cm³ |
-| 5th planet        | 1.81E-05 m⊕ | 1.609 g/cm³ |
+| Body                | Mass        | Density     |
+| ------------------- | -----------:| -----------:|
+| 1st planet          |   0.0553 m⊕ | 5.427 g/cm³ |
+| 2nd planet          |    0.815 m⊕ | 5.243 g/cm³ |
+| 3rd planet          |    317.8 m⊕ | 1.326 g/cm³ |
+| * 3rd planet’s moon |    0.107 m⊕ | 3.933 g/cm³ |
+| 4th planet          |     14.5 m⊕ | 1.271 g/cm³ |
+| 5th planet          | 1.81E-05 m⊕ | 1.609 g/cm³ |
 
-By the way, those are the numbers for Mercury, Venus, Jupiter, Mars, Uranus and Enceladus, seeing that I was slightly lazy.
+By the way, those are the numbers for Mercury, Venus, Jupiter, Mars, Uranus and Enceladus, because I was slightly lazy.
 
 Ignore the “density of satellite” field for now, although you might check back later for the third planet’s moon.
 
