@@ -64,3 +64,7 @@ For a bonus, scroll up to the “Satellite appearance” calculator and check ou
 ### Step 3: Whirling everything around ###
 
 Using the “Orbital properties” calculator on the Planet sheet you can then find out the most basic orbit data. Note that eccentric orbits and orbital resonances are not yet supported, but this calculator can give you a rough idea how things fit together.
+
+### Step 4: Go with the flow ###
+
+Using the data you have worked out as a base, you may want to continue by doing more detailed and realistic calculations for the elements of the solar system, or simulating the entire system in a software such as Universe Sandbox.
