@@ -1,3 +1,17 @@
+### Screenshots v0.13 ###
+
+#### The new “Lunar habitability” calculator – Google Sheets ####
+
+[[images/screenshot-05-satellite-sheets-v0.13.png]]
+
+#### Star sheet – LibreOffice ####
+
+[[images/screenshot-06-star-libreoffice-v0.13.png]]
+
+#### Structure sheet – Excel Online ####
+
+[[images/screenshot-07-structure-excel-v0.13.png]]
+
 ### Screenshots v0.12 ###
 
 #### Disaster sheet – LibreOffice ####
