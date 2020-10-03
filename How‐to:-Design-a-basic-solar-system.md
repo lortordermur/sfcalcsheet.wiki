@@ -2,8 +2,8 @@ This brief tutorial is meant to guide you through the basic steps of a very comm
 
 1. A scorchingly hot rocky planet;
 2. a “moist greenhouse” world with a pronounced greenhouse effect near the inner limit of the habitable zone;
-3. a gas giant with a sort-of habitable moon that has a CO₂ atmosphere;
-4. a single large gas giant far beyond the circumstellar habitable zone; and
+3. a large gas giant with a sort-of habitable moon that has a CO₂ atmosphere;
+4. a single gas giant far beyond the circumstellar habitable zone; and
 5. a frigid ice planet far out.
 
 ---
