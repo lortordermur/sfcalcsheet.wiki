@@ -1,6 +1,6 @@
 This brief tutorial is meant to guide you through the basic steps of a very common task in sci‐fi worldbuilding: Creating a solar system. In this example we will design a small and rather compact solar system around a K0 type star containing the following additional bodies:
 
-1. A scorching hot rocky planet;
+1. A scorchingly hot rocky planet;
 2. a “moist greenhouse” world with a pronounced greenhouse effect near the inner limit of the habitable zone;
 3. a gas giant with a sort-of habitable moon that has a CO₂ atmosphere;
 4. a single large gas giant far beyond the circumstellar habitable zone; and
