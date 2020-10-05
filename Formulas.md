@@ -9,7 +9,7 @@ This is an index of most formulas used internally by [SFCalcSheet](https://githu
 
 [[images/formulas/formula-luminosity-from-absolute-magnitude.png]]
 
-M = Absolute magnitude, L = Luminosity (Suns)
+L = Luminosity (Suns), M = Absolute magnitude
 
 **Absolute magnitude from luminosity**
 
