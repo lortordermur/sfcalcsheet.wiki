@@ -2,6 +2,6 @@
 
 **[[Screenshots]]**
 
-**[[Formulas]]**
-
 **[[How‐tos]]**
+
+**[[Formulas]]**
