@@ -132,7 +132,7 @@ r(h) = Radius of Hill sphere (m), d = Distance to orbited body (m), m = Mass of 
 
 [[images/formulas/formula-tidal-force.png]]
 
-F(t) = Tidal force (per unit mass), G = Gravitational constant, m = Mass of causing body (kg), r = Radius of affected body (m), d = Distance between bodies (m)
+F(t) = Tidal force (m/s²), G = Gravitational constant, m = Mass of causing body (kg), r = Radius of affected body (m), d = Distance between bodies (m)
 
 **Habitable zone limits**
 
