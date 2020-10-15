@@ -1,3 +1,13 @@
+### Screenshots v0.14 ###
+
+#### The new “Ring system” calculator – LibreOffice ####
+
+[[images/screenshot-08-ringsystem-libreoffice-v0.14.png]]
+
+#### Structure properties and resources – LibreOffice ####
+
+[[images/screenshot-09-structureproperties-libreoffice-v0.14.png]]
+
 ### Screenshots v0.13 ###
 
 #### The new “Lunar habitability” calculator – Google Sheets ####
