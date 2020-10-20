@@ -69,7 +69,7 @@ l = Life span (years), m = Mass (Suns)
 
 [[images/formulas/formula-luminosity-relative-to-zams-zero-age-main-sequence.png]]
 
-L = Luminosity (Suns), m = Mass (Suns), t = Age of star (years)
+L = Relative luminosity (ZAMS = 1), m = Mass (Suns), t = Age of star (years)
 
 **Orbital period of binary orbit from distance and mass**
 
