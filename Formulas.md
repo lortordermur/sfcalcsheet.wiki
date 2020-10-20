@@ -51,13 +51,13 @@ r = Radius (Suns), m = Mass (Suns)
 
 [[images/formulas/formula-inner-rim-of-habitable-zone.png]]
 
-r(h(inner)) = Inner rim (AU), L = Luminosity (Suns). This is a conservative formula resulting in a narrow HZ.
+r(h(inner)) = Inner rim (AU), L = Luminosity (Suns). This is a conservative formula resulting in a narrow HZ. Use the “habitable zone limits” formula for more flexibility.
 
 **Outer rim of habitable zone**
 
 [[images/formulas/formula-outer-rim-of-habitable-zone.png]]
 
-r(h(outer)) = Outer rim (AU), L = Luminosity (Suns). This is a conservative formula resulting in a narrow HZ.
+r(h(outer)) = Outer rim (AU), L = Luminosity (Suns). This is a conservative formula resulting in a narrow HZ. Use the “habitable zone limits” formula for more flexibility.
 
 **Main sequence life span from mass**
 
