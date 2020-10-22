@@ -40,16 +40,16 @@ Again, write down the calculated data, especially the thermal properties.
 
 Scroll up to the “Physical properties” calculator. Input the values from the table for the five planets plus the habitable moon and jot down any results you need:
 
-| Body                | Mass        | Density     |
-| ------------------- | -----------:| -----------:|
-| 1st planet          |   0.0553 m⊕ | 5.427 g/cm³ |
-| 2nd planet          |    0.815 m⊕ | 5.243 g/cm³ |
-| 3rd planet          |    317.8 m⊕ | 1.326 g/cm³ |
-| * 3rd planet’s moon |    0.107 m⊕ | 3.933 g/cm³ |
-| 4th planet          |     14.5 m⊕ | 1.271 g/cm³ |
-| 5th planet          | 1.81E-05 m⊕ | 1.609 g/cm³ |
+| Body                | Mass       | Density   |
+| ------------------- | ----------:| ---------:|
+| 1st planet          |    0.06 m⊕ | 5.4 g/cm³ |
+| 2nd planet          |     0.8 m⊕ | 5.2 g/cm³ |
+| 3rd planet          |     300 m⊕ | 1.3 g/cm³ |
+| * 3rd planet’s moon |    0.12 m⊕ | 3.9 g/cm³ |
+| 4th planet          |      15 m⊕ | 1.3 g/cm³ |
+| 5th planet          | 1.8E-05 m⊕ | 1.6 g/cm³ |
 
-By the way, those are the numbers for Mercury, Venus, Jupiter, Mars, Uranus and Enceladus, because I was slightly lazy.
+Those numbers are, by the way, loosely based on Mercury, Venus, Jupiter, Mars, Uranus and Enceladus.
 
 Ignore the “density of satellite” field for now, although you might check back later for the third planet’s moon.
 
