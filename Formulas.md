@@ -266,7 +266,7 @@ r = Shockwave radius (m), E = Explosion energy (J), Δt = Time since detonation 
 
 ### Travel formulas ###
 
-**Time dilation (observer time)**
+**Time dilation (outside observer) / relativistic mass**
 
 [[images/formulas/formula-time-dilation-observer-time.png]]
 
