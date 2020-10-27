@@ -32,6 +32,6 @@ Some examples:
 
 Surely you already got the idea and hang of this after working with the spreadsheet a bit. But you can become faster. Copy any result using the **`Ctrl`+`C`** keyboard shortcut and paste it into any input field using **`Ctrl`+`Alt`+`Shift`+`V`** or the **`Edit` -> `Paste Special` -> `Paste Unformatted Text`** menu item. Just keep in mind that using the standard paste will also paste cell attributes and result in an error.
 
-### Doing math during input ###
+### Do necessary math right during input ###
 
 Did you know that you can perform math directly in input cells? Just type an equals sign with the selection on the cell, then type your formula and press Enter.
