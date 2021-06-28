@@ -237,6 +237,12 @@ d(crlower) = Crater diameter lower bound, d(c) = approximate crater diameter
 
 d(crupper) = Crater diameter upper bound, d(c) = approximate crater diameter
 
+**Energy of matter/antimatter annihilation**
+
+[[images/formulas/formula-energy-of-antimatter-annihilation.png]]
+
+E = Released energy (J), c = Speed of light (m/s)
+
 **Bomb blast maximum fireball radius**
 
 [[images/formulas/formula-bomb-blast-maximum-fireball-radius.png]]
@@ -262,6 +268,12 @@ d = Crater diameter (m), E = Bomb yield (kt TNT)
 [[images/formulas/formula-bomb-blast-shockwave-radius.png]]
 
 r = Shockwave radius (m), E = Explosion energy (J), Δt = Time since detonation (s), ρ = Mass density of medium (kg/m³)
+
+**Earthquake energy**
+
+[[images/formulas/formula-earthquake-magnitude-to-joules.png]]
+
+E = Released energy (J), M = Earthquake magnitude
 
 
 ### Travel formulas ###
