@@ -241,7 +241,7 @@ d(crupper) = Crater diameter upper bound, d(c) = approximate crater diameter
 
 [[images/formulas/formula-energy-of-antimatter-annihilation.png]]
 
-E = Released energy (J), c = Speed of light (m/s)
+E = Released energy (J), m = Total reaction mass, c = Speed of light (m/s)
 
 **Bomb blast maximum fireball radius**
 
