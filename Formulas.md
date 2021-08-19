@@ -47,6 +47,14 @@ r = radius (Suns), m = mass (Suns)
 
 r = radius (Suns), m = mass (Suns)
 
+**Surface temperature from mass**
+
+[[images/formulas/formula-surface-temperature-from-mass.png]]
+
+T(s) = surface temperature (K), m = mass (Suns)
+
+5778 is the Sun’s surface temperature in Kelvin.
+
 **Inner rim of habitable zone**
 
 [[images/formulas/formula-inner-rim-of-habitable-zone.png]]
