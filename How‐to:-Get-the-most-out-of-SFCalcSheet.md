@@ -5,7 +5,7 @@ Below is a collection of hints to aid you in getting the most out of the spreads
 Keyboard shortcuts can speed up working with SFCalcSheet a lot, however they can differ between spreadsheet programs. Here are some important shortcuts in LibreOffice:
 
 * **`Arrow keys`**: Move around
-* **`F2`** (or just start typing): Edit cell content, Esc to cancel
+* **`F2`** (or just start typing): Edit cell content, `Esc` to cancel
 * **`Ctrl`+`Home`**: Go to cell A1
 * **`Ctrl`+`PgUp`/`PgDn`**: Switch between sheets
 * **`Shift`+`click`** (on sheet tabs): Select multiple sheets
