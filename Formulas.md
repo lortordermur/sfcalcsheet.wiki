@@ -1,0 +1,1 @@
+The formulas are now maintained exclusively in the [formulas.pdf](https://github.com/lortordermur/sfcalcsheet/blob/master/formulas.pdf) file.
