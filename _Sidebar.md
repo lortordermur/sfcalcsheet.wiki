@@ -3,5 +3,3 @@
 **[[Screenshots]]**
 
 **[[How‐tos]]**
-
-**[[Formulas]]**
